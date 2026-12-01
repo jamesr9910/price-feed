@@ -1,194 +1,194 @@
 {
-  "as_of": "2026-11-28T03:28:31Z",
+  "as_of": "2026-12-01T10:07:53Z",
   "prices": {
     "AGG": {
-      "price": 96.24,
-      "quote_date": "2026-11-27",
+      "price": 96.2,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "AVUV": {
-      "price": 119.9,
-      "quote_date": "2026-11-27",
+      "price": 119.15,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "BND": {
-      "price": 71.38,
-      "quote_date": "2026-11-27",
+      "price": 71.37,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "BNDX": {
-      "price": 47.61,
-      "quote_date": "2026-11-27",
+      "price": 47.73,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "BYND": {
-      "price": 4.62,
-      "quote_date": "2026-11-27",
+      "price": 4.65,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "EMB": {
-      "price": 91.14,
-      "quote_date": "2026-11-27",
+      "price": 90.82,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "FAGIX": {
-      "price": 10.68,
-      "quote_date": "2026-11-27",
+      "price": 10.73,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "FSRIX": {
-      "price": 11.76,
-      "quote_date": "2026-11-27",
+      "price": 11.78,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "FZILX": {
-      "price": 15.8,
-      "quote_date": "2026-11-27",
+      "price": 15.96,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "FZROX": {
-      "price": 25.52,
-      "quote_date": "2026-11-27",
+      "price": 25.68,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "GBIL": {
-      "price": 100.16,
-      "quote_date": "2026-11-27",
+      "price": 100.17,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "GLD": {
-      "price": 334.4,
-      "quote_date": "2026-11-27",
+      "price": 332.15,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "IEFA": {
-      "price": 93.6,
-      "quote_date": "2026-11-27",
+      "price": 93.46,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "ITOT": {
-      "price": 159.27,
-      "quote_date": "2026-11-27",
+      "price": 160.09,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "JCPB": {
-      "price": 45.49,
-      "quote_date": "2026-11-27",
+      "price": 45.48,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "JPST": {
       "price": 50.39,
-      "quote_date": "2026-11-27",
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "MUB": {
-      "price": 103.95,
-      "quote_date": "2026-11-27",
+      "price": 103.96,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "NVS": {
-      "price": 154.08,
-      "quote_date": "2026-11-27",
+      "price": 150.6,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "SCHD": {
-      "price": 35.67,
-      "quote_date": "2026-11-27",
+      "price": 35.44,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "SMH": {
-      "price": 440.06,
-      "quote_date": "2026-11-27",
+      "price": 449.22,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "SPEM": {
-      "price": 47.13,
-      "quote_date": "2026-11-27",
+      "price": 47.91,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "SPMD": {
-      "price": 63.64,
-      "quote_date": "2026-11-27",
+      "price": 63.51,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "SPSM": {
-      "price": 53.82,
-      "quote_date": "2026-11-27",
+      "price": 53.58,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "SPY": {
-      "price": 728.32,
-      "quote_date": "2026-11-27",
+      "price": 732.92,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "SPYM": {
-      "price": 85.75,
-      "quote_date": "2026-11-27",
+      "price": 86.15,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "STIP": {
-      "price": 100.39,
-      "quote_date": "2026-11-27",
+      "price": 100.35,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "TFI": {
-      "price": 44.11,
-      "quote_date": "2026-11-27",
+      "price": 44.1,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "VBR": {
-      "price": 244.13,
-      "quote_date": "2026-11-27",
+      "price": 242.7,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "VEA": {
-      "price": 66.86,
-      "quote_date": "2026-11-27",
+      "price": 67.03,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "VIGI": {
-      "price": 97.77,
-      "quote_date": "2026-11-27",
+      "price": 97.37,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "VNQ": {
-      "price": 96.24,
-      "quote_date": "2026-11-27",
+      "price": 95.15,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "VOE": {
-      "price": 209.33,
-      "quote_date": "2026-11-27",
+      "price": 208.26,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "VTEB": {
-      "price": 48.82,
-      "quote_date": "2026-11-27",
+      "price": 48.81,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "VTI": {
-      "price": 359.4,
-      "quote_date": "2026-11-27",
+      "price": 361.08,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "VTV": {
-      "price": 223.8,
-      "quote_date": "2026-11-27",
+      "price": 223.3,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "VWO": {
-      "price": 54.08,
-      "quote_date": "2026-11-27",
+      "price": 55.04,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "VWOB": {
-      "price": 63.36,
-      "quote_date": "2026-11-27",
+      "price": 63.16,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     },
     "VXUS": {
-      "price": 79.52,
-      "quote_date": "2026-11-27",
+      "price": 80.08,
+      "quote_date": "2026-11-30",
       "source": "yfinance"
     }
   },
