@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T22:21:07Z",
+  "as_of": "2026-12-09T06:03:29Z",
   "prices": {
     "AGG": {
       "price": 95.56,
@@ -38,22 +38,22 @@
     },
     "FAGIX": {
       "price": 10.66,
-      "quote_date": "2026-12-07",
+      "quote_date": "2026-12-08",
       "source": "yfinance"
     },
     "FSRIX": {
-      "price": 11.73,
-      "quote_date": "2026-12-07",
+      "price": 11.72,
+      "quote_date": "2026-12-08",
       "source": "yfinance"
     },
     "FZILX": {
-      "price": 15.94,
-      "quote_date": "2026-12-07",
+      "price": 15.97,
+      "quote_date": "2026-12-08",
       "source": "yfinance"
     },
     "FZROX": {
-      "price": 25.3,
-      "quote_date": "2026-12-07",
+      "price": 25.42,
+      "quote_date": "2026-12-08",
       "source": "yfinance"
     },
     "GBIL": {
