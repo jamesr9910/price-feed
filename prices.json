@@ -1,204 +1,204 @@
 {
-  "as_of": "2026-12-15T15:38:27Z",
+  "as_of": "2026-12-16T20:15:52Z",
   "prices": {
     "AGG": {
-      "price": 96.42,
-      "quote_date": "2026-12-14",
+      "price": 96.47,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "AVUV": {
-      "price": 110.57,
-      "quote_date": "2026-12-14",
+      "price": 108.24,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "BND": {
-      "price": 71.51,
-      "quote_date": "2026-12-14",
+      "price": 71.55,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "BNDX": {
-      "price": 48.1,
-      "quote_date": "2026-12-14",
+      "price": 48.12,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "BYND": {
-      "price": 7.85,
-      "quote_date": "2026-12-14",
+      "price": 10.69,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "CRWV": {
-      "price": 39.55,
-      "quote_date": "2026-12-14",
+      "price": 41.24,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "EMB": {
-      "price": 90.1,
-      "quote_date": "2026-12-14",
+      "price": 90.03,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "FAGIX": {
-      "price": 10.59,
-      "quote_date": "2026-12-14",
+      "price": 10.57,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "FSRIX": {
       "price": 11.73,
-      "quote_date": "2026-12-14",
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "FZILX": {
-      "price": 15.02,
-      "quote_date": "2026-12-14",
+      "price": 14.83,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "FZROX": {
-      "price": 24.21,
-      "quote_date": "2026-12-14",
+      "price": 23.9,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "GBIL": {
       "price": 99.99,
-      "quote_date": "2026-12-14",
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "GLD": {
-      "price": 335.36,
-      "quote_date": "2026-12-14",
+      "price": 339.13,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "IAGG": {
-      "price": 50.49,
-      "quote_date": "2026-12-14",
+      "price": 50.51,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "IEFA": {
-      "price": 90.99,
-      "quote_date": "2026-12-14",
+      "price": 89.25,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "ITOT": {
-      "price": 152.69,
-      "quote_date": "2026-12-14",
+      "price": 150.22,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "JCPB": {
-      "price": 45.47,
-      "quote_date": "2026-12-14",
+      "price": 45.51,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "JPST": {
-      "price": 50.28,
-      "quote_date": "2026-12-14",
+      "price": 50.3,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "MUB": {
-      "price": 102.55,
-      "quote_date": "2026-12-14",
+      "price": 102.56,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "NVS": {
-      "price": 149.52,
-      "quote_date": "2026-12-14",
+      "price": 149.45,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "SCHD": {
-      "price": 33.63,
-      "quote_date": "2026-12-14",
+      "price": 33.04,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "SMH": {
-      "price": 414.88,
-      "quote_date": "2026-12-14",
+      "price": 409.58,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "SPEM": {
-      "price": 45.62,
-      "quote_date": "2026-12-14",
+      "price": 45.14,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "SPMD": {
-      "price": 61.46,
-      "quote_date": "2026-12-14",
+      "price": 60.56,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "SPSM": {
-      "price": 51.1,
-      "quote_date": "2026-12-14",
+      "price": 50.12,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "SPY": {
-      "price": 697.43,
-      "quote_date": "2026-12-14",
+      "price": 688.57,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "SPYM": {
-      "price": 81.77,
-      "quote_date": "2026-12-14",
+      "price": 80.75,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "STIP": {
-      "price": 99.65,
-      "quote_date": "2026-12-14",
+      "price": 99.61,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "TFI": {
-      "price": 43.36,
-      "quote_date": "2026-12-14",
+      "price": 43.4,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "VBR": {
-      "price": 231.01,
-      "quote_date": "2026-12-14",
+      "price": 227.06,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "VEA": {
-      "price": 65.19,
-      "quote_date": "2026-12-14",
+      "price": 64.44,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "VIGI": {
-      "price": 94.29,
-      "quote_date": "2026-12-14",
+      "price": 93.61,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "VNQ": {
-      "price": 94.82,
-      "quote_date": "2026-12-14",
+      "price": 94.62,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "VOE": {
-      "price": 198.43,
-      "quote_date": "2026-12-14",
+      "price": 195.71,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "VTEB": {
-      "price": 48.05,
-      "quote_date": "2026-12-14",
+      "price": 48.02,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "VTI": {
-      "price": 344.55,
-      "quote_date": "2026-12-14",
+      "price": 340.26,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "VTV": {
-      "price": 215.58,
-      "quote_date": "2026-12-14",
+      "price": 212.48,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "VWO": {
-      "price": 52.43,
-      "quote_date": "2026-12-14",
+      "price": 51.87,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "VWOB": {
-      "price": 62.66,
-      "quote_date": "2026-12-14",
+      "price": 62.63,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     },
     "VXUS": {
-      "price": 77.42,
-      "quote_date": "2026-12-14",
+      "price": 76.59,
+      "quote_date": "2026-12-15",
       "source": "yfinance"
     }
   },
